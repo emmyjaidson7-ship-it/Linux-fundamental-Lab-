@@ -407,10 +407,6 @@ results.
 - Packet transmission and reception statistics.
 - Round-trip time analysis.
 
-### Full Project Report
-
-[Insert link to the uploaded project PDF]
-
 ### Screenshot Gallery
 
 <!--
@@ -535,10 +531,6 @@ a controlled virtual environment.
 All system and network diagnostic techniques should be used
 responsibly and only on systems and networks where appropriate
 authorisation exists.
-
-## License
-
-[Insert preferred project license]
 
 ## Author
 
