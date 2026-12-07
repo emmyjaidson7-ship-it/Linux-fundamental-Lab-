@@ -562,14 +562,4 @@ Linux system administration, and continuous technical development.
 - Linux documentation and manual pages.
 - Open-source cybersecurity community.
 
-## Project Status
 
-**Completed — Foundational Cybersecurity Practical Lab**
-
----
-
-*Building practical cybersecurity expertise through hands-on
-learning, technical investigation, and continuous improvement.*
-
-If you find this project helpful, consider giving the
-repository a star.
